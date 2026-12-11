@@ -1,0 +1,57 @@
+# Costruisce, firma e pubblica il repository APT sul ramo gh-pages (servito da GitHub Pages).
+# Parte a ogni push su main (per esempio quando si aggiunge un nuovo .deb in pool/) o a mano.
+# Nessuna azione di terzi: solo git, apt-ftparchive e gpg dell'immagine Ubuntu di GitHub.
+name: Pubblica il repository APT
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-apt
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Scarica i file
+        run: |
+          git init -q src
+          cd src
+          git fetch -q --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git checkout -q FETCH_HEAD
+
+      - name: Strumenti
+        run: |
+          command -v apt-ftparchive >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q apt-utils; }
+
+      - name: Costruisci il repository
+        working-directory: src
+        run: scripts/build-repo.sh "$RUNNER_TEMP/site"
+
+      - name: Firma
+        working-directory: src
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: scripts/sign-repo.sh "$RUNNER_TEMP/site"
+
+      - name: Pubblica su gh-pages
+        working-directory: ${{ runner.temp }}/site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Repository APT da ${GITHUB_SHA::7}"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic $auth" \
+              push -q --force "https://github.com/${GITHUB_REPOSITORY}.git" gh-pages
+          echo "Pubblicato."
