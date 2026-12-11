@@ -16,6 +16,10 @@ Impronta: `5E00EFF7C9F06DFEAAF8C993A45A35391A3EC225` (ed25519, solo firma).
 La parte privata sta **solo** nel segreto `APT_SIGNING_KEY` delle GitHub Actions di questo repository:
 non è nel repository, non è nel pacchetto. `scripts/sign-repo.sh` rifiuta qualunque chiave con un'altra impronta.
 
+## Creare la chiave (una volta sola)
+
+`scripts/crea-chiave.sh`, lanciato sul PC di chi gestisce il repository: crea la chiave in memoria (/dev/shm), mostra la parte privata da incollare nel segreto `APT_SIGNING_KEY` e poi la cancella; salva la parte pubblica in `~/bbguard-chiave-pubblica.asc`.
+
 ## Pubblicare una nuova versione
 
 1. Copiare `bbguard_<versione>_all.deb` in `pool/main/b/bbguard/` (tenere le ultime 2-3 versioni, togliere le più vecchie).
