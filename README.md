@@ -12,7 +12,7 @@ Il pacchetto `bbguard` (dalla 0.24.0) installa da solo:
 
 ## Chiave di firma
 
-Impronta: `5E00EFF7C9F06DFEAAF8C993A45A35391A3EC225` (ed25519, solo firma).
+Impronta: `71A542C1A3CB8238995D8960F200B058E31E5A42` (ed25519, solo firma).
 La parte privata sta **solo** nel segreto `APT_SIGNING_KEY` delle GitHub Actions di questo repository:
 non è nel repository, non è nel pacchetto. `scripts/sign-repo.sh` rifiuta qualunque chiave con un'altra impronta.
 
