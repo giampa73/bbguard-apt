@@ -1,0 +1,52 @@
+Package: bbguard
+Architecture: all
+Version: 0.24.0
+Priority: optional
+Section: utils
+Maintainer: Gian <gian@localhost>
+Installed-Size: 4348
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, clamav-daemon, dbus, policykit-1 | polkitd, python3 (>= 3.11) | python3-tomli, gpgv, gpg, clamav
+Recommends: policykit-1 | pkexec, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, librsvg2-common, ca-certificates
+Conflicts: clamguard
+Replaces: clamguard
+Filename: pool/main/b/bbguard/bbguard_0.24.0_all.deb
+Size: 673574
+MD5sum: dbde7bbf2feb35573d227747922ccbe4
+SHA1: 3a3ccd2c19df1cf511d01dd7b8e1eec6f89edf9b
+SHA256: 749b4691bc0e7b13f13abab892154b9f09763003c3210098cc30f9b33caa1673
+SHA512: ee6e8dc3fbdc23bf00a00ba46af7884c8133d2f9e02b1e191fb59a509287f0415e5621f86c8e10e0ae7dbffc3a45bc1f2dbbe66fea69857b47a6dfdcf170b2da
+Homepage: https://giampa73.github.io/bbguard-apt
+Description: Antivirus per Linux basato su ClamAV, con protezione in tempo reale
+ BBguard offre scansione manuale, quarantena e un servizio di protezione in
+ tempo reale (fanotify) che controlla i programmi prima dell'esecuzione e i
+ file appena scritti, appoggiandosi al demone clamd di ClamAV.
+ Un'API D-Bus (con autorizzazione polkit) collega demone e interfaccia: quarantena di
+ sistema, impostazioni e notifiche. Include un'interfaccia grafica GTK e un'icona nella barra delle applicazioni
+ (scudo verde = protezione attiva, scudo rosso = non attiva o problema).
+
+Package: bbguard
+Architecture: all
+Version: 0.25.0
+Priority: optional
+Section: utils
+Maintainer: Gian <gian@localhost>
+Installed-Size: 4396
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, clamav-daemon, dbus, policykit-1 | polkitd, python3 (>= 3.11) | python3-tomli, gpgv, gpg, clamav
+Recommends: policykit-1 | pkexec, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, librsvg2-common, ca-certificates
+Conflicts: clamguard
+Replaces: clamguard
+Filename: pool/main/b/bbguard/bbguard_0.25.0_all.deb
+Size: 681498
+MD5sum: 12b0ec4016698b11801b4ed0a91d8437
+SHA1: 0a733170054b0525eba238663c136be8496a9fba
+SHA256: aa4bf552be340755bdc5f30fab16831457375078fc58aed42c2f8d6e67fca667
+SHA512: 7efa3b9bd0c00f2253bcdc9b4dc2b7b3784fe2a7b5b5e558e1819a2f9574db20ebd07b00e5ff82b18009b506d11f65dddad73e414f12b135f5288bd4da4d10cb
+Homepage: https://giampa73.github.io/bbguard-apt
+Description: Antivirus per Linux basato su ClamAV, con protezione in tempo reale
+ BBguard offre scansione manuale, quarantena e un servizio di protezione in
+ tempo reale (fanotify) che controlla i programmi prima dell'esecuzione e i
+ file appena scritti, appoggiandosi al demone clamd di ClamAV.
+ Un'API D-Bus (con autorizzazione polkit) collega demone e interfaccia: quarantena di
+ sistema, impostazioni e notifiche. Include un'interfaccia grafica GTK e un'icona nella barra delle applicazioni
+ (scudo verde = protezione attiva, scudo rosso = non attiva o problema).
+
