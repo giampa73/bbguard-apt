@@ -10,6 +10,12 @@ Il pacchetto `bbguard` (dalla 0.24.0) installa da solo:
 - `/etc/apt/sources.list.d/bbguard.list`: `deb [signed-by=/usr/share/keyrings/bbguard-archive-keyring.gpg] https://giampa73.github.io/bbguard-apt stable main`;
 - `/etc/apt/preferences.d/bbguard.pref`: da questo indirizzo apt accetta solo il pacchetto `bbguard`.
 
+## Segnalare un problema
+Dalla versione 0.29.0 BBguard ha il pulsante **«Segnala un problema»** (in alto nella finestra e nel menu
+dell'icona) e il comando `bbguard segnala`: raccoglie diagnostica, versione, sistema e registro del servizio
+senza dati personali, li mostra e apre la pagina [Issues](https://github.com/giampa73/bbguard-apt/issues/new)
+già compilata. Serve un account GitHub; le segnalazioni sono pubbliche.
+
 ## Chiave di firma
 
 Impronta: `71A542C1A3CB8238995D8960F200B058E31E5A42` (ed25519, solo firma).
