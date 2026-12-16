@@ -1,4 +1,21 @@
-# bbguard-apt
+# BBguard
+
+**Antivirus gratuito e libero per Linux Mint e Ubuntu, basato su ClamAV**, con protezione in tempo reale,
+blocco dei ransomware, dei programmi scaricati sconosciuti e dei siti pericolosi. In italiano.
+
+👉 **Pagina del progetto e installazione: https://giampa73.github.io/bbguard-apt**
+
+Installazione rapida (Linux Mint 21/22, Ubuntu 22.04/24.04):
+
+    wget https://giampa73.github.io/bbguard-apt/bbguard_latest_all.deb
+    sudo apt install ./bbguard_latest_all.deb
+
+Poi BBguard si aggiorna da solo con il Gestore aggiornamenti. Licenza GPL-3.0 o successive, senza garanzia.
+Problemi: pulsante «Segnala un problema» nella finestra, oppure [Issues](https://github.com/giampa73/bbguard-apt/issues).
+
+---
+
+## Per chi gestisce il repository
 
 Repository APT di **BBguard** (antivirus per Linux Mint basato su ClamAV), pubblicato con GitHub Pages:
 
@@ -29,6 +46,7 @@ non è nel repository, non è nel pacchetto. `scripts/sign-repo.sh` rifiuta qual
 ## Pubblicare una nuova versione
 
 1. Copiare `bbguard_<versione>_all.deb` in `pool/main/b/bbguard/` (tenere le ultime 2-3 versioni, togliere le più vecchie).
+   La versione più alta diventa anche `bbguard_latest_all.deb` e la «Versione attuale» della pagina (`index.html`).
 2. Commit e push su `main`.
 3. L'azione «Pubblica il repository APT» costruisce gli indici (`scripts/build-repo.sh`), li firma
    (`scripts/sign-repo.sh`) e li mette sul ramo `gh-pages`. Nel pool sono ammessi solo pacchetti `bbguard` per `all`.

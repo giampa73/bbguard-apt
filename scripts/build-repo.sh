@@ -27,12 +27,20 @@ done
 
 rm -rf "$OUT"; mkdir -p "$OUT"
 cp -r pool "$OUT/pool"
-cp bbguard-archive-keyring.gpg bbguard-archive-keyring.asc FINGERPRINT index.html "$OUT/"
+cp bbguard-archive-keyring.gpg bbguard-archive-keyring.asc FINGERPRINT index.html mascotte-128.png "$OUT/"
 touch "$OUT/.nojekyll"
+latest=$(printf '%s\n' "${debs[@]}" | sort -V | tail -1)
+latest_ver=$(dpkg-deb -f "$latest" Version)
+cp "$latest" "$OUT/bbguard_latest_all.deb"          # link fisso per la prima installazione
 links=$(for f in $(printf '%s\n' "${debs[@]}" | sort -rV); do
     printf '<li><a href="%s">%s</a></li>\n' "$f" "$(basename "$f")"; done)
-python3 -c 'import sys; p=sys.argv[1]; s=open(p).read(); open(p,"w").write(s.replace("<!--PACCHETTI-->", sys.argv[2]))' \
-    "$OUT/index.html" "$links"
+python3 - "$OUT/index.html" "$links" "$latest_ver" <<'PY'
+import sys
+p, links, ver = sys.argv[1:4]
+s = open(p, encoding="utf-8").read()
+s = s.replace("<!--PACCHETTI-->", links).replace("<!--VERSIONE-->", ver)
+open(p, "w", encoding="utf-8").write(s)
+PY
 cd "$OUT"
 for arch in $ARCHES; do
     d=dists/stable/main/binary-$arch
