@@ -1,18 +1,70 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><title>BBguard - repository APT</title>
+<html lang="it"><head><meta charset="utf-8"><title>BBguard - antivirus per Linux Mint</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>body{font-family:sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.5}code,pre{background:#f2f2f2;padding:.1rem .3rem}pre{padding:.6rem;overflow-x:auto}</style>
+<meta name="description" content="BBguard: antivirus gratuito e libero per Linux Mint e Ubuntu, basato su ClamAV, con protezione in tempo reale.">
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Ubuntu,sans-serif;max-width:48rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#1d2125}
+header{display:flex;gap:1.2rem;align-items:center}header img{width:103px;height:128px}
+h1{margin:.2rem 0}.sub{color:#555;margin:0}
+code,pre{background:#f2f3f5;border-radius:4px;font-size:.92em}code{padding:.1rem .3rem}pre{padding:.7rem .9rem;overflow-x:auto}
+.btn{display:inline-block;background:#2e7d32;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}
+.note{background:#fff8e1;border-left:4px solid #f9a825;padding:.5rem .9rem}
+ul.feat li{margin:.25rem 0}small{color:#666}
+</style>
 </head><body>
-<h1>BBguard - repository APT</h1>
-<p>Da qui Linux Mint (e Ubuntu) scarica gli aggiornamenti di BBguard, l'antivirus basato su ClamAV.
-Dopo la prima installazione BBguard si aggiorna da solo con il Gestore aggiornamenti.</p>
-<h2>Prima installazione</h2>
-<p>Scarica il pacchetto più recente e aprilo con un doppio clic. Il pacchetto aggiunge da solo questo repository e la sua chiave.</p>
+<header><img src="mascotte-128.png" alt="Mascotte di BBguard"><div>
+<h1>BBguard</h1><p class="sub">Antivirus gratuito e libero per Linux Mint e Ubuntu, basato su ClamAV</p>
+<p class="sub">Versione attuale: <b><!--VERSIONE--></b></p></div></header>
+
+<h2>Cosa fa</h2>
+<ul class="feat">
+<li><b>Protezione in tempo reale</b>: controlla i file appena scritti e i programmi prima che partano, e blocca quelli infetti.</li>
+<li><b>Ransomware</b>: se un programma comincia a rendere illeggibili i tuoi documenti lo mette in pausa e ti chiede cosa fare.</li>
+<li><b>Programmi scaricati sconosciuti</b>: un programma scaricato che nessuno conosce viene fermato al primo avvio, finché non lo consenti tu.</li>
+<li><b>Siti pericolosi</b>: blocca i siti di truffe e malware noti.</li>
+<li><b>Controllo cloud</b> (facoltativo): chiede a Team Cymru e, con la tua chiave, a VirusTotal se un programma nuovo è un malware noto. Viene inviata solo l'impronta del file, mai il file.</li>
+<li>Chiavette, dischi esterni, posta di Thunderbird, scansioni pianificate, quarantena, aree di avvio automatico.</li>
+<li>Finestra e icona nella barra in italiano; si aggiorna da solo con il Gestore aggiornamenti.</li>
+</ul>
+
+<h2>Installazione</h2>
+<p>Serve Linux Mint 21 o 22 (oppure Ubuntu 22.04 / 24.04). ClamAV occupa circa 1 GB di memoria: sui PC con 8 GB
+BBguard attiva da solo il risparmio memoria.</p>
+<p><a class="btn" href="bbguard_latest_all.deb">Scarica BBguard <!--VERSIONE--></a></p>
+<p>Apri il file scaricato con un doppio clic e premi «Installa». Oppure, da terminale:</p>
+<pre>wget https://giampa73.github.io/bbguard-apt/bbguard_latest_all.deb
+sudo apt install ./bbguard_latest_all.deb</pre>
+<p>La prima volta ClamAV scarica le sue firme (qualche minuto). Poi trovi BBguard nel menu e lo scudo nella barra.
+Per controllare che tutto funzioni: finestra di BBguard → <i>Efficacia</i> → «Esegui la prova» (usa solo file di prova innocui).</p>
+<p class="note">Il pacchetto aggiunge questo repository con la sua chiave, e da qui accetta soltanto il pacchetto
+<code>bbguard</code>. Le versioni nuove arrivano dal Gestore aggiornamenti.</p>
+
+<h2>Disinstallazione</h2>
+<pre>sudo apt remove bbguard</pre>
+<p>Toglie anche il repository e la chiave. ClamAV resta installato: lo togli con <code>sudo apt remove clamav-daemon</code>.</p>
+
+<h2>Privacy</h2>
+<p>BBguard non ha un server suo e non raccoglie dati. Scarica le firme di ClamAV, di Sanesecurity e gli elenchi dei siti
+pericolosi. Il controllo cloud manda solo l'impronta SHA-256 dei programmi nuovi (puoi spegnerlo nelle Impostazioni).
+La segnalazione dei problemi ti mostra tutto prima e non invia nulla senza di te.</p>
+
+<h2>Problemi e domande</h2>
+<p>Nella finestra di BBguard premi «Segnala un problema», oppure apri una
+<a href="https://github.com/giampa73/bbguard-apt/issues">segnalazione su GitHub</a>.</p>
+
+<h2>Licenza</h2>
+<p>BBguard è software libero, licenza <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0 o successive</a>,
+senza alcuna garanzia. Usa ClamAV, le firme di Sanesecurity, regole YARA di Elastic e ReversingLabs e gli elenchi
+HaGeZi, ognuno con la propria licenza (dettagli in <code>/usr/share/doc/bbguard/copyright</code>).
+Il programma (in Python) è incluso per intero nel pacchetto, in <code>/usr/lib/python3/dist-packages/bbguard</code>.</p>
+<p>Nessun antivirus riconosce tutto: tieni una copia di sicurezza dei tuoi file.</p>
+
+<h2>Tutte le versioni</h2>
 <ul>
 <!--PACCHETTI-->
 </ul>
 <h2>Chiave di firma</h2>
 <p>Il repository è firmato con la chiave <a href="bbguard-archive-keyring.asc">bbguard-archive-keyring.asc</a>, impronta:</p>
 <pre>71A5 42C1 A3CB 8238 995D 8960 F200 B058 E31E 5A42</pre>
-<p>La chiave vale solo per questo repository (<code>signed-by</code>) e apt accetta da qui soltanto il pacchetto <code>bbguard</code>.</p>
+<p><small>La chiave vale solo per questo repository (<code>signed-by</code>).</small></p>
 </body></html>
