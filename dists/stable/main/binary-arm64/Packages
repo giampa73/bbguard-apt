@@ -1,0 +1,84 @@
+Package: bbguard
+Architecture: all
+Version: 0.28.1
+Priority: optional
+Section: utils
+Maintainer: Gian Paolo <mail@bongo-online.net>
+Installed-Size: 1824
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, clamav-daemon, dbus, polkitd | policykit-1, python3 (>= 3.11) | python3-tomli, gpgv, gpg, clamav
+Recommends: pkexec | policykit-1, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, librsvg2-common, ca-certificates
+Conflicts: clamguard
+Replaces: clamguard
+Filename: pool/main/b/bbguard/bbguard_0.28.1_all.deb
+Size: 863196
+MD5sum: bed98b9fc19a5f19c0c41bd34e4238a6
+SHA1: 2e83649d324337400df39271b1779c9ee2ea756a
+SHA256: c4dd1d7d3769f0a1268e593324430cf3bb25bc699a4ef341febf89d70564ba31
+SHA512: 6da3a0505139ce019ecd81c17cffb7122d2dcb82a5629173978c9c7a6bbfaaa53c14577c9cf21edcccbd5d85a02421d9afa904e43b84393d5d49324f3422b108
+Homepage: https://giampa73.github.io/bbguard-apt
+Description: Antivirus per Linux basato su ClamAV, con protezione in tempo reale
+ BBguard offre scansione manuale, quarantena e un servizio di protezione in
+ tempo reale (fanotify) che controlla i programmi prima dell'esecuzione e i
+ file appena scritti, appoggiandosi al demone clamd di ClamAV.
+ .
+ Comprende anche protezione dal ransomware basata sul comportamento, blocco
+ dei siti pericolosi, firme aggiuntive (Sanesecurity, YARA, MalwareBazaar),
+ controllo cloud delle impronte, scansione delle aree critiche e un'icona
+ nella barra delle applicazioni (scudo verde = protezione attiva).
+
+Package: bbguard
+Architecture: all
+Version: 0.29.0
+Priority: optional
+Section: utils
+Maintainer: Gian Paolo <mail@bongo-online.net>
+Installed-Size: 1864
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, clamav-daemon, dbus, polkitd | policykit-1, python3 (>= 3.11) | python3-tomli, gpgv, gpg, clamav
+Recommends: pkexec | policykit-1, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, librsvg2-common, ca-certificates
+Conflicts: clamguard
+Replaces: clamguard
+Filename: pool/main/b/bbguard/bbguard_0.29.0_all.deb
+Size: 870984
+MD5sum: 83b3f4c094f08e0be86f9f46dc8ced29
+SHA1: 37f3a9c4b5ddbcaf5cad7e9d06793a826a59d1bb
+SHA256: f4bb93c8697726a455c934153202a5f0359bc35a9e65a315725eff0823f51675
+SHA512: 5dc52ffeb672e2639e217913beb3ae0902cdee976e00d5f53acac5fc5362f6047469733cabc57f9ae5ca70950548f9055fbf3cdc4878e7c5cda564dc12a5d74c
+Homepage: https://giampa73.github.io/bbguard-apt
+Description: Antivirus per Linux basato su ClamAV, con protezione in tempo reale
+ BBguard offre scansione manuale, quarantena e un servizio di protezione in
+ tempo reale (fanotify) che controlla i programmi prima dell'esecuzione e i
+ file appena scritti, appoggiandosi al demone clamd di ClamAV.
+ .
+ Comprende anche protezione dal ransomware basata sul comportamento, blocco
+ dei siti pericolosi, firme aggiuntive (Sanesecurity, YARA, MalwareBazaar),
+ controllo cloud delle impronte, scansione delle aree critiche e un'icona
+ nella barra delle applicazioni (scudo verde = protezione attiva).
+
+Package: bbguard
+Architecture: all
+Version: 0.30.0
+Priority: optional
+Section: utils
+Maintainer: Gian Paolo <mail@bongo-online.net>
+Installed-Size: 1864
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, clamav-daemon, dbus, polkitd | policykit-1, python3 (>= 3.11) | python3-tomli, gpgv, gpg, clamav
+Recommends: pkexec | policykit-1, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, librsvg2-common, ca-certificates
+Conflicts: clamguard
+Replaces: clamguard
+Filename: pool/main/b/bbguard/bbguard_0.30.0_all.deb
+Size: 871470
+MD5sum: 1f84c699d6f04a3aea0729d07674f885
+SHA1: 63a076503b603d3cfa5aaf9a3067b46e2a75697d
+SHA256: 25ebef70fdb6ecad1be390917213d3272278a35cadfb78b3074f87d4f8d699dd
+SHA512: 615f703a18a09718db47e282c32848e0284fd26188d0eef586c2a31ade969a5ffa83bef828c0282856cf5041dd02ba38d298276d79ec091e49f3417fa54dc11e
+Homepage: https://giampa73.github.io/bbguard-apt
+Description: Antivirus per Linux basato su ClamAV, con protezione in tempo reale
+ BBguard offre scansione manuale, quarantena e un servizio di protezione in
+ tempo reale (fanotify) che controlla i programmi prima dell'esecuzione e i
+ file appena scritti, appoggiandosi al demone clamd di ClamAV.
+ .
+ Comprende anche protezione dal ransomware basata sul comportamento, blocco
+ dei siti pericolosi, firme aggiuntive (Sanesecurity, YARA, MalwareBazaar),
+ controllo cloud delle impronte, scansione delle aree critiche e un'icona
+ nella barra delle applicazioni (scudo verde = protezione attiva).
+
