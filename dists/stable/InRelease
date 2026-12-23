@@ -1,0 +1,58 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 i386
+Codename: stable
+Components: main
+Date: Wed, 23 Dec 2026 10:24:56 +0000
+Description: BBguard, antivirus per Linux
+Label: BBguard
+Origin: BBguard
+Suite: stable
+MD5Sum:
+ eff335ac0f8592654604c12fd9c31468             4424 main/binary-amd64/Packages
+ 8ca47f2ccb18aaf0f7f45720422f25be             1358 main/binary-amd64/Packages.gz
+ 01dd8d1352472e45756f99aaf85cc7a4             1380 main/binary-amd64/Packages.xz
+ eff335ac0f8592654604c12fd9c31468             4424 main/binary-arm64/Packages
+ 8ca47f2ccb18aaf0f7f45720422f25be             1358 main/binary-arm64/Packages.gz
+ 01dd8d1352472e45756f99aaf85cc7a4             1380 main/binary-arm64/Packages.xz
+ eff335ac0f8592654604c12fd9c31468             4424 main/binary-i386/Packages
+ 8ca47f2ccb18aaf0f7f45720422f25be             1358 main/binary-i386/Packages.gz
+ 01dd8d1352472e45756f99aaf85cc7a4             1380 main/binary-i386/Packages.xz
+SHA1:
+ 021f266c534134310cfc5f4bb1752b37b54bd645             4424 main/binary-amd64/Packages
+ 78de9b5d024eee3cb54e3bfdfb0d7cba0863d230             1358 main/binary-amd64/Packages.gz
+ 7d1684ac7832c4ca9bae6d50544eba34710460f8             1380 main/binary-amd64/Packages.xz
+ 021f266c534134310cfc5f4bb1752b37b54bd645             4424 main/binary-arm64/Packages
+ 78de9b5d024eee3cb54e3bfdfb0d7cba0863d230             1358 main/binary-arm64/Packages.gz
+ 7d1684ac7832c4ca9bae6d50544eba34710460f8             1380 main/binary-arm64/Packages.xz
+ 021f266c534134310cfc5f4bb1752b37b54bd645             4424 main/binary-i386/Packages
+ 78de9b5d024eee3cb54e3bfdfb0d7cba0863d230             1358 main/binary-i386/Packages.gz
+ 7d1684ac7832c4ca9bae6d50544eba34710460f8             1380 main/binary-i386/Packages.xz
+SHA256:
+ 5875157efa9c16b3db4c4fa1229bb74f52dcdde4c8d9a3f98968f9ada9aa4dd4             4424 main/binary-amd64/Packages
+ 7c55e09897396b1f244626a2624aabbb50de6496be53df065231a56db7dd6245             1358 main/binary-amd64/Packages.gz
+ 0e41d611feb05ec85cfdf8b61d1f6ce4a5894f3cc69ce64b2c420915e070dd8e             1380 main/binary-amd64/Packages.xz
+ 5875157efa9c16b3db4c4fa1229bb74f52dcdde4c8d9a3f98968f9ada9aa4dd4             4424 main/binary-arm64/Packages
+ 7c55e09897396b1f244626a2624aabbb50de6496be53df065231a56db7dd6245             1358 main/binary-arm64/Packages.gz
+ 0e41d611feb05ec85cfdf8b61d1f6ce4a5894f3cc69ce64b2c420915e070dd8e             1380 main/binary-arm64/Packages.xz
+ 5875157efa9c16b3db4c4fa1229bb74f52dcdde4c8d9a3f98968f9ada9aa4dd4             4424 main/binary-i386/Packages
+ 7c55e09897396b1f244626a2624aabbb50de6496be53df065231a56db7dd6245             1358 main/binary-i386/Packages.gz
+ 0e41d611feb05ec85cfdf8b61d1f6ce4a5894f3cc69ce64b2c420915e070dd8e             1380 main/binary-i386/Packages.xz
+SHA512:
+ 8f2cdd8fb56b7c35a89ad38b850c81fd63b702411d6d8fe9ca6633283a4c028c47e7492f748a9cd75adfa005898ab955f36e5cab4b756bf89a2382d3e1a3892d             4424 main/binary-amd64/Packages
+ c4594fd9a2410ab35bb8f4f296309906bce0ff43660b735c867738bc92c8939f55628f4978a6b2e29862acf81410859fcf012f88c14f4d245d2109fd590e870c             1358 main/binary-amd64/Packages.gz
+ 27e1fba6dd8fa15eece0000c9007cc683975213bb7b80a2e08ece8282b5f8c9bbd0e6a198cbe4bfc2607dd68c0ab0eda4ac11a389ebb29d44c1a4bfcb0e2e983             1380 main/binary-amd64/Packages.xz
+ 8f2cdd8fb56b7c35a89ad38b850c81fd63b702411d6d8fe9ca6633283a4c028c47e7492f748a9cd75adfa005898ab955f36e5cab4b756bf89a2382d3e1a3892d             4424 main/binary-arm64/Packages
+ c4594fd9a2410ab35bb8f4f296309906bce0ff43660b735c867738bc92c8939f55628f4978a6b2e29862acf81410859fcf012f88c14f4d245d2109fd590e870c             1358 main/binary-arm64/Packages.gz
+ 27e1fba6dd8fa15eece0000c9007cc683975213bb7b80a2e08ece8282b5f8c9bbd0e6a198cbe4bfc2607dd68c0ab0eda4ac11a389ebb29d44c1a4bfcb0e2e983             1380 main/binary-arm64/Packages.xz
+ 8f2cdd8fb56b7c35a89ad38b850c81fd63b702411d6d8fe9ca6633283a4c028c47e7492f748a9cd75adfa005898ab955f36e5cab4b756bf89a2382d3e1a3892d             4424 main/binary-i386/Packages
+ c4594fd9a2410ab35bb8f4f296309906bce0ff43660b735c867738bc92c8939f55628f4978a6b2e29862acf81410859fcf012f88c14f4d245d2109fd590e870c             1358 main/binary-i386/Packages.gz
+ 27e1fba6dd8fa15eece0000c9007cc683975213bb7b80a2e08ece8282b5f8c9bbd0e6a198cbe4bfc2607dd68c0ab0eda4ac11a389ebb29d44c1a4bfcb0e2e983             1380 main/binary-i386/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRxpULBo8uCOJldiWDyALBY4x5aQgUCayuheAAKCRDyALBY4x5a
+QlWXAQCbN5IdKY8Jv9wyR0z/xFWZ+/85w0ry+Yc5xfPBfuG5pwD9FVVb1Ju9CerN
+SQ6wBidM97lcrj7J2LBSSHFxqwuO8gA=
+=+RMQ
+-----END PGP SIGNATURE-----
