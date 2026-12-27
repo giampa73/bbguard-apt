@@ -1,0 +1,48 @@
+Architectures: amd64 arm64 i386
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 18:10:00 +0000
+Description: BBguard, antivirus per Linux
+Label: BBguard
+Origin: BBguard
+Suite: stable
+MD5Sum:
+ 25fd89eab7df4391bd09bba6a284464c             4452 main/binary-amd64/Packages
+ 8a87ec8091044784530466d6a27d7904             1361 main/binary-amd64/Packages.gz
+ fca8c304aa4f9300a8327364fe58a180             1380 main/binary-amd64/Packages.xz
+ 25fd89eab7df4391bd09bba6a284464c             4452 main/binary-arm64/Packages
+ 8a87ec8091044784530466d6a27d7904             1361 main/binary-arm64/Packages.gz
+ fca8c304aa4f9300a8327364fe58a180             1380 main/binary-arm64/Packages.xz
+ 25fd89eab7df4391bd09bba6a284464c             4452 main/binary-i386/Packages
+ 8a87ec8091044784530466d6a27d7904             1361 main/binary-i386/Packages.gz
+ fca8c304aa4f9300a8327364fe58a180             1380 main/binary-i386/Packages.xz
+SHA1:
+ a7ef66904112c15f1313496b37fb66deed13277f             4452 main/binary-amd64/Packages
+ 80be230bfe758da43bb5f731cbf87c50698c88b1             1361 main/binary-amd64/Packages.gz
+ 5a0aff7ee983130bcc44c08628a8a1ecdf900412             1380 main/binary-amd64/Packages.xz
+ a7ef66904112c15f1313496b37fb66deed13277f             4452 main/binary-arm64/Packages
+ 80be230bfe758da43bb5f731cbf87c50698c88b1             1361 main/binary-arm64/Packages.gz
+ 5a0aff7ee983130bcc44c08628a8a1ecdf900412             1380 main/binary-arm64/Packages.xz
+ a7ef66904112c15f1313496b37fb66deed13277f             4452 main/binary-i386/Packages
+ 80be230bfe758da43bb5f731cbf87c50698c88b1             1361 main/binary-i386/Packages.gz
+ 5a0aff7ee983130bcc44c08628a8a1ecdf900412             1380 main/binary-i386/Packages.xz
+SHA256:
+ 56dbda8b18c3f0258941046a22e048e21323f71c9c033260be2cd5a0f8d11dc7             4452 main/binary-amd64/Packages
+ 37125deabf7a9fb9d220c101b9ad757177b52af03fb1085ab6feb95618238cce             1361 main/binary-amd64/Packages.gz
+ c4e354c58e5edf7f9909274a751c89c61c206cd115056d79b4be1dcc8a9ee18a             1380 main/binary-amd64/Packages.xz
+ 56dbda8b18c3f0258941046a22e048e21323f71c9c033260be2cd5a0f8d11dc7             4452 main/binary-arm64/Packages
+ 37125deabf7a9fb9d220c101b9ad757177b52af03fb1085ab6feb95618238cce             1361 main/binary-arm64/Packages.gz
+ c4e354c58e5edf7f9909274a751c89c61c206cd115056d79b4be1dcc8a9ee18a             1380 main/binary-arm64/Packages.xz
+ 56dbda8b18c3f0258941046a22e048e21323f71c9c033260be2cd5a0f8d11dc7             4452 main/binary-i386/Packages
+ 37125deabf7a9fb9d220c101b9ad757177b52af03fb1085ab6feb95618238cce             1361 main/binary-i386/Packages.gz
+ c4e354c58e5edf7f9909274a751c89c61c206cd115056d79b4be1dcc8a9ee18a             1380 main/binary-i386/Packages.xz
+SHA512:
+ 90cf99e9e86b1fe3aa8baa4b13dd4b273b16a44574dd9dc43ca424f2f395fc505db8677ccdc53704e5995ba10406cb3ac03680ef2d2aaf7a6c016fd5454d1a15             4452 main/binary-amd64/Packages
+ 03c87f7b9ef845f27f7ba0f35d356565a0c3b462336295b13628f95c4bc4890d3a2ceac840a5e749986acd7bd32aaf783ef64c0e1c93c5fc54f20f010315f36d             1361 main/binary-amd64/Packages.gz
+ 5e08d8707cf0f6a1d249859dfb2f0513c9edeceae3c61bc1c280262dbd476f999c96965e5c2c8a309dc4ac4eda2413f745d68306cdbfc4cb59e7488888d90d5b             1380 main/binary-amd64/Packages.xz
+ 90cf99e9e86b1fe3aa8baa4b13dd4b273b16a44574dd9dc43ca424f2f395fc505db8677ccdc53704e5995ba10406cb3ac03680ef2d2aaf7a6c016fd5454d1a15             4452 main/binary-arm64/Packages
+ 03c87f7b9ef845f27f7ba0f35d356565a0c3b462336295b13628f95c4bc4890d3a2ceac840a5e749986acd7bd32aaf783ef64c0e1c93c5fc54f20f010315f36d             1361 main/binary-arm64/Packages.gz
+ 5e08d8707cf0f6a1d249859dfb2f0513c9edeceae3c61bc1c280262dbd476f999c96965e5c2c8a309dc4ac4eda2413f745d68306cdbfc4cb59e7488888d90d5b             1380 main/binary-arm64/Packages.xz
+ 90cf99e9e86b1fe3aa8baa4b13dd4b273b16a44574dd9dc43ca424f2f395fc505db8677ccdc53704e5995ba10406cb3ac03680ef2d2aaf7a6c016fd5454d1a15             4452 main/binary-i386/Packages
+ 03c87f7b9ef845f27f7ba0f35d356565a0c3b462336295b13628f95c4bc4890d3a2ceac840a5e749986acd7bd32aaf783ef64c0e1c93c5fc54f20f010315f36d             1361 main/binary-i386/Packages.gz
+ 5e08d8707cf0f6a1d249859dfb2f0513c9edeceae3c61bc1c280262dbd476f999c96965e5c2c8a309dc4ac4eda2413f745d68306cdbfc4cb59e7488888d90d5b             1380 main/binary-i386/Packages.xz
